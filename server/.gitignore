@@ -1,2 +1,3 @@
 /node_modules
 .env
+db/cet_mca.sql

@@ -12,7 +12,7 @@ const dbConfig = {
       type: 'ntlm',                        // Windows Authentication
       options: {
         userName: 'aruncp',                // Username portion
-        domain: 'NALASHAA'                 // Domain portion
+        domain: 'ACP'                 // Domain portion
       }
     },
     trustedConnection: true                // Enable Windows Authentication

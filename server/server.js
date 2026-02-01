@@ -1257,7 +1257,6 @@ app.post('/attemptSubjective/:regno/:subjective_id/:quiz_id/:exam_id', async (re
       const evaluatedAnswers = await Promise.all(
         answersWithQuestions.map(async (item) => {
             if (item.max_mark <= 0) return { ...item, mark: 0 };
-
             try {
                 const model = genAI.getGenerativeModel({ model: "gemini-2.5-pro-exp-03-25" });
                 const prompt = `Evaluate this answer on a scale of 0 to ${item.max_mark}. Only respond with a number.\n\nQuestion: ${item.question_text}\nAnswer: ${item.answer}\n\nScore (0-${item.max_mark}):`;
